@@ -97,6 +97,7 @@ HidrApp/
 │   └── schema.sql         # Esquema PostgreSQL + PostGIS (DDL + datos iniciales)
 ├── docs/
 │   ├── arquitectura.md    # Arquitectura, tecnologías y justificación
+│   ├── despliegue.md      # Guía de despliegue (Supabase, Railway, Vercel)
 │   ├── er_hidrapp.png     # Diagrama entidad-relación
 │   └── modulos.md         # Listado de módulos con prioridad y estado
 └── README.md
@@ -114,7 +115,7 @@ https://github.com/cridvon/HidrApp
 | Backend (API) | Railway | _(completar al desplegar)_ |
 | Base de datos | Supabase (PostgreSQL + PostGIS) | — |
 
-Variables de entorno: ver `backend/.env.example` y `frontend/.env.example`.
+Paso a paso en [`docs/despliegue.md`](docs/despliegue.md). Variables de entorno: `backend/.env.example` y `frontend/.env.example`.
 
 ## Cómo correrlo en local
 
